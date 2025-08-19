@@ -1,0 +1,188 @@
+{
+  "customers": [
+    {
+      "customername": "Legacy ABC2",
+      "status": "New",
+      "services": [
+        "Microsoft 365"
+      ],
+      "cost": 0.0,
+      "retail_cost": 0.0
+    },
+    {
+      "customername": "ABC US1 Proofpoint",
+      "status": "Active",
+      "services": [
+        "Microsoft 365",
+        "Azure"
+      ],
+      "cost": 13424.4,
+      "retail_cost": 15000.0
+    },
+    {
+      "customername": "ABC US3 Proofpoint",
+      "status": "Active",
+      "services": [],
+      "cost": 0.0,
+      "retail_cost": 0.0
+    },
+    {
+      "customername": "Customer 4",
+      "status": "New",
+      "services": [
+        "SharePoint",
+        "Dynamics 365",
+        "Power Platform"
+      ],
+      "cost": 8460.89,
+      "retail_cost": 9812.58
+    },
+    {
+      "customername": "Customer 5",
+      "status": "Inactive",
+      "services": [],
+      "cost": 0.0,
+      "retail_cost": 0.0
+    },
+    {
+      "customername": "Customer 6",
+      "status": "Active",
+      "services": [
+        "Power Platform"
+      ],
+      "cost": 1157.35,
+      "retail_cost": 1575.16
+    },
+    {
+      "customername": "Customer 7",
+      "status": "Active",
+      "services": [],
+      "cost": 0.0,
+      "retail_cost": 0.0
+    },
+    {
+      "customername": "Customer 8",
+      "status": "Active",
+      "services": [],
+      "cost": 0.0,
+      "retail_cost": 0.0
+    },
+    {
+      "customername": "Customer 9",
+      "status": "New",
+      "services": [
+        "Teams"
+      ],
+      "cost": 3540.15,
+      "retail_cost": 4307.32
+    },
+    {
+      "customername": "Customer 10",
+      "status": "Active",
+      "services": [
+        "Power Platform",
+        "Azure"
+      ],
+      "cost": 2577.77,
+      "retail_cost": 3507.92
+    },
+    {
+      "customername": "Customer 11",
+      "status": "Inactive",
+      "services": [
+        "Teams",
+        "Security"
+      ],
+      "cost": 9255.05,
+      "retail_cost": 13773.24
+    },
+    {
+      "customername": "Customer 12",
+      "status": "Inactive",
+      "services": [],
+      "cost": 0.0,
+      "retail_cost": 0.0
+    },
+    {
+      "customername": "Customer 13",
+      "status": "New",
+      "services": [
+        "Security",
+        "Azure",
+        "SharePoint"
+      ],
+      "cost": 4807.04,
+      "retail_cost": 6585.97
+    },
+    {
+      "customername": "Customer 14",
+      "status": "Inactive",
+      "services": [
+        "SharePoint",
+        "Microsoft 365",
+        "Dynamics 365"
+      ],
+      "cost": 8368.46,
+      "retail_cost": 11403.19
+    },
+    {
+      "customername": "Customer 15",
+      "status": "New",
+      "services": [
+        "Power Platform"
+      ],
+      "cost": 2619.44,
+      "retail_cost": 3508.01
+    },
+    {
+      "customername": "Customer 16",
+      "status": "Active",
+      "services": [
+        "SharePoint",
+        "Dynamics 365",
+        "Microsoft 365"
+      ],
+      "cost": 7677.51,
+      "retail_cost": 9044.38
+    },
+    {
+      "customername": "Customer 17",
+      "status": "Active",
+      "services": [
+        "Azure"
+      ],
+      "cost": 2501.04,
+      "retail_cost": 2990.97
+    },
+    {
+      "customername": "Customer 18",
+      "status": "New",
+      "services": [
+        "Power Platform"
+      ],
+      "cost": 2296.5,
+      "retail_cost": 2624.85
+    },
+    {
+      "customername": "Customer 19",
+      "status": "New",
+      "services": [
+        "SharePoint",
+        "Dynamics 365"
+      ],
+      "cost": 4580.44,
+      "retail_cost": 5990.51
+    },
+    {
+      "customername": "Customer 20",
+      "status": "Inactive",
+      "services": [
+        "Teams",
+        "Power Platform",
+        "Microsoft 365"
+      ],
+      "cost": 2731.27,
+      "retail_cost": 3134.24
+    }
+  ]
+}
